@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://namanrathi27.github.io/sitemap.xml
