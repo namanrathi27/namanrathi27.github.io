@@ -19,7 +19,6 @@ cv:
         start_date: 2021-04
         highlights:
           - Built and launched an AI analytics agent that translates natural-language business questions into governed SQL, charts, and reports through a semantic layer unifying Snowflake, Looker, dbt, metric definitions, lineage, query history, and analyst expertise; delivered through Slack with LLM observability and a self-healing feedback loop powered by Langfuse trace analysis.
-          - Built analytics models and analyzed AI conversations for Discover, an AI-powered conversational car-search experience, using engagement, quality, and execution-trace insights to improve agent performance and the shopper experience.
           - Replaced legacy clickstream tracking with a Snowplow-based architecture that became the enterprise data foundation, enabling 75 downstream models, reducing core dataset compute times by 90%, and powering ML products (PriceVantage, Propensity to Buy) and ad sales segments generating $267K+ in direct revenue.
           - Owned the core session data models in dbt serving as CarGurus' single source of truth for site analytics, A/B testing, and marketing attribution, underlying 9 of the top 30 Looker Explores company-wide.
           - Architected genStats, a centralized A/B test analysis framework that reduced average experiment analysis time by 38% while increasing throughput; adopted across 6 product domains as the organizational standard for analyzing A/B tests.
