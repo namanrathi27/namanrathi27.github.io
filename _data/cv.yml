@@ -10,6 +10,8 @@ cv:
   social_networks:
     - network: GitHub
       username: namanrathi27
+    - network: LinkedIn
+      username: namanrathi
 
   sections:
     Experience:
